@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850417538562",
+    "project_id": "scholaralert-3ee37",
+    "storage_bucket": "scholaralert-3ee37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850417538562:android:78fc7a5cdb142ad004391b",
+        "android_client_info": {
+          "package_name": "com.example.scholar_alert_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrvBaWk-BBXCDPd99eQQLoLfYL1haItmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
